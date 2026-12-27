@@ -1,0 +1,199 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --sage-bg: #EBECF0;
+  --sage-hi: #FFFFFF;
+  --sage-sh: #CBCCD1;
+  --sage-text: #2D3748;
+  --sage-muted: #566275;
+  --sage-subtle: #667387;
+  --sage-accent: #4E6B54;
+  --sage-accent-hover: #3F5744;
+  --sage-accent-soft: #DCE4DE;
+  --sage-accent-text: #FFFFFF;
+  --sage-warn: #9A5B13;
+  --sage-warn-soft: #EAE1D5;
+  --sage-danger: #9B3535;
+  --sage-danger-soft: #EAE0E0;
+  --sage-divider: rgba(45, 55, 72, 0.08);
+  --shadow-raised: 8px 8px 18px var(--sage-sh), -8px -8px 18px var(--sage-hi);
+  --shadow-raised-sm: 4px 4px 10px var(--sage-sh), -4px -4px 10px var(--sage-hi);
+  --shadow-raised-hover: 10px 10px 22px var(--sage-sh), -10px -10px 22px var(--sage-hi);
+  --shadow-inset: inset 4px 4px 9px var(--sage-sh), inset -4px -4px 9px var(--sage-hi);
+  --shadow-inset-sm: inset 2px 2px 5px var(--sage-sh), inset -2px -2px 5px var(--sage-hi);
+}
+
+.dark {
+  --sage-bg: #23262D;
+  --sage-hi: #2C3039;
+  --sage-sh: #181A1F;
+  --sage-text: #E6E8EC;
+  --sage-muted: #A7B0BF;
+  --sage-subtle: #8C96A7;
+  --sage-accent: #87B58E;
+  --sage-accent-hover: #99C4A0;
+  --sage-accent-soft: #2B362E;
+  --sage-accent-text: #161B17;
+  --sage-warn: #E2B370;
+  --sage-warn-soft: #332E26;
+  --sage-danger: #E08A8A;
+  --sage-danger-soft: #352728;
+  --sage-divider: rgba(230, 232, 236, 0.08);
+  --shadow-raised: 8px 8px 18px var(--sage-sh), -8px -8px 18px var(--sage-hi);
+  --shadow-raised-sm: 4px 4px 10px var(--sage-sh), -4px -4px 10px var(--sage-hi);
+  --shadow-raised-hover: 10px 10px 22px var(--sage-sh), -10px -10px 22px var(--sage-hi);
+  --shadow-inset: inset 4px 4px 9px var(--sage-sh), inset -4px -4px 9px var(--sage-hi);
+  --shadow-inset-sm: inset 2px 2px 5px var(--sage-sh), inset -2px -2px 5px var(--sage-hi);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--sage-bg);
+    color: var(--sage-text);
+    font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 200ms ease, color 200ms ease;
+  }
+
+  .dark body {
+    letter-spacing: 0.008em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: "Plus Jakarta Sans", "DM Sans", system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-num {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.neo-card {
+  background-color: var(--sage-bg);
+  box-shadow: var(--shadow-raised);
+  border-radius: 20px;
+}
+
+.neo-card-sm {
+  background-color: var(--sage-bg);
+  box-shadow: var(--shadow-raised-sm);
+  border-radius: 16px;
+}
+
+.neo-well {
+  background-color: var(--sage-bg);
+  box-shadow: var(--shadow-inset);
+  border-radius: 16px;
+}
+
+.neo-well-sm {
+  background-color: var(--sage-bg);
+  box-shadow: var(--shadow-inset-sm);
+  border-radius: 12px;
+}
+
+.neo-btn {
+  background-color: var(--sage-bg);
+  color: var(--sage-text);
+  box-shadow: var(--shadow-raised-sm);
+  border-radius: 12px;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+.neo-btn:hover:not(:disabled) {
+  box-shadow: var(--shadow-raised-hover);
+  transform: translateY(-1px);
+}
+
+.neo-btn:active:not(:disabled) {
+  box-shadow: var(--shadow-inset-sm);
+  transform: translateY(0);
+}
+
+.neo-btn:focus-visible {
+  outline: 2px solid var(--sage-accent);
+  outline-offset: 2px;
+}
+
+.neo-btn-primary {
+  background-color: var(--sage-accent);
+  color: var(--sage-accent-text);
+  box-shadow: var(--shadow-raised-sm);
+  border-radius: 12px;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 140ms ease;
+}
+
+.neo-btn-primary:hover:not(:disabled) {
+  background-color: var(--sage-accent-hover);
+  transform: translateY(-1px);
+}
+
+.neo-btn-primary:active:not(:disabled) {
+  transform: translateY(0);
+  opacity: 0.92;
+}
+
+.neo-btn-primary:focus-visible {
+  outline: 2px solid var(--sage-accent);
+  outline-offset: 2px;
+}
+
+.neo-input {
+  background-color: var(--sage-bg);
+  color: var(--sage-text);
+  box-shadow: var(--shadow-inset-sm);
+  border-radius: 12px;
+  border: 1px solid transparent;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.neo-input::placeholder {
+  color: var(--sage-subtle);
+}
+
+.neo-input:focus {
+  outline: none;
+  border-color: var(--sage-accent);
+}
+
+.sage-divider {
+  border-color: var(--sage-divider);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+.sage-enter {
+  animation: sageFadeUp 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes sageFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

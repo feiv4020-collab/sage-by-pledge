@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "visitors": {
+    "170c3b0e-4aca-48bd-935f-d5b2be7c40a8": {
+      "id": "170c3b0e-4aca-48bd-935f-d5b2be7c40a8",
+      "activeMode": "demo",
+      "createdAt": "2026-12-23T22:04:45.991Z",
+      "updatedAt": "2026-12-23T22:04:45.991Z",
+      "learner": {
+        "profile": null,
+        "draft": null,
+        "confirmed": null,
+        "sessions": [],
+        "quizzes": [],
+        "ledger": []
+      }
+    },
+    "7f23e3d6-eabf-47f1-a6a2-87ad1a7dceba": {
+      "id": "7f23e3d6-eabf-47f1-a6a2-87ad1a7dceba",
+      "activeMode": "new",
+      "createdAt": "2026-12-23T22:38:45.278Z",
+      "updatedAt": "2026-12-23T22:38:51.132Z",
+      "learner": {
+        "profile": {
+          "name": "Tester",
+          "goal": "data analysis with spreadsheets and SQL",
+          "level": "Beginner",
+          "whyItMatters": "career",
+          "dailyMinutes": 15,
+          "bestTimeOfDay": "Evening",
+          "mainDistraction": "Phone",
+          "pastAttempts": "First try",
+          "pledgeAmount": "₦0 / week",
+          "pledgeAmountMinor": 0,
+          "currency": "NGN"
+        },
+        "draft": {
+          "plan": {
+            "rationale": "Welcome to your data analysis journey. Since this is your first attempt and you are balancing your career goals, we will start gently in Week 1 with shorter sessions to build a calm daily habit. We will then gradually step up to the full fifteen-minute limit as we explore spreadsheets and SQL together.",
+            "weeks": [
+              {
+                "theme": "Spreadsheet Foundations",
+                "why": "We start light to build a comfortable daily habit.",
+                "days": [
+                  {
+                    "day": 1,
+                    "title": "Spreadsheet Interface",
+                    "objective": "Explore the layout and basic navigation of a spreadsheet.",
+                    "minutes": 10,
+                    "search_query": "excel google sheets beginner interface"
+                  },
+                  {
+                    "day": 2,
+                    "title": "Data Entry",
+                    "objective": "Enter text and numbers correctly into cells.",
+                    "minutes": 10,
+                    "search_query": "how to enter data in excel sheets"
+                  },
+                  {
+                    "day": 3,
+                    "title": "Basic Formatting",
+                    "objective": "Format text, numbers, and basic grid lines.",
+                    "minutes": 10,
+                    "search_query": "basic cell formatting excel sheets"
+                  },
+                  {
+                    "day": 4,
+                    "title": "Simple Formulas",
+                    "objective": "Write your first addition and subtraction formulas.",
+                    "minutes": 10,
+                    "search_query": "simple formulas in excel sheets"
+                  },
+                  {
+                    "day": 5,
+                    "title": "Basic Functions",
+                    "objective": "Use SUM and AVERAGE functions.",
+                    "minutes": 10,
+                    "search_query": "sum and average functions google sheets"
+                  },
+                  {
+                    "day": 6,
+                    "title": "Sorting Data",
+                    "objective": "Sort rows alphabetically and numerically.",
+                    "minutes": 10,
+                    "search_query": "how to sort data in spreadsheets"
+                  },
+                  {
+                    "day": 7,
+                    "title": "Week 1 Review",
+                    "objective": "Practice basic data entry and simple formulas.",
+                    "minutes": 10,
+                    "search_query": "beginner spreadsheet practice tutorial"
+                  }
+                ]
+              },
+              {
+                "theme": "Intermediate Spreadsheets",
+                "why": "Now that the habit is set, we explore deeper spreadsheet tools.",
+                "days": [
+                  {
+                    "day": 8,
+                    "title": "Filtering Data",
+                    "objective": "Filter rows to find specific information.",
+                    "minutes": 15,
+                    "search_query": "how to use filters in excel sheets"
+                  },
+                  {
+                    "day": 9,
+                    "title": "Conditional Formatting",
+                    "objective": "Highlight cells based on specific rules.",
+                    "minutes": 15,
+                    "search_query": "conditional formatting beginner tutorial"
+                  },
+                  {
+                    "day": 10,
+                    "title": "Absolute References",
+                    "objective": "Understand fixed cell references with dollar signs.",
+                    "minutes": 15,
+                    "search_query": "absolute cell reference excel"
+                  },
+                  {
+                    "day": 11,
+                    "title": "Introduction to VLOOKUP",
+                    "objective": "Search for data across columns using VLOOKUP.",
+                    "minutes": 15,
+                    "search_query": "vlookup for beginners tutorial"
+                  },
+                  {
+                    "day": 12,
+                    "title": "Introduction to XLOOKUP",
+                    "objective": "Use XLOOKUP to find data flexibly.",
+                    "minutes": 15,
+                    "search_query": "xlookup tutorial beginner"
+                  },
+                  {
+                    "day": 13,
+                    "title": "Basic Charts",
+                    "objective": "Create a simple bar chart from data.",
+                    "minutes": 15,
+                    "search_query": "how to make charts in google sheets"
+                  },
+                  {
+                    "day": 14,
+                    "title": "Week 2 Review",
+                    "objective": "Review filtering and lookup functions.",
+                    "minutes": 15,
+                    "search_query": "spreadsheet functions practice"
+                  }
+                ]
+              },
+              {
+                "theme": "Introduction to SQL",
+                "why": "Transitioning from spreadsheets to databases with SQL.",
+                "days": [
+                  {
+                    "day": 15,
+                    "title": "What is SQL?",
+                    "objective": "Understand databases and relational data concepts.",
+                    "minutes": 15,
+                    "search_query": "what is sql database introduction"
+                  },
+                  {
+                    "day": 16,
+                    "title": "SELECT Statements",
+                    "objective": "Write your first basic SELECT query.",
+                    "minutes": 15,
+                    "search_query": "sql select statement beginner"
+                  },
+                  {
+                    "day": 17,
+                    "title": "SELECT DISTINCT",
+                    "objective": "Retrieve unique values using DISTINCT.",
+                    "minutes": 15,
+                    "search_query": "sql distinct tutorial"
+                  },
+                  {
+                    "day": 18,
+                    "title": "WHERE Clause",
+                    "objective": "Filter database rows using the WHERE clause.",
+                    "minutes": 15,
+                    "search_query": "sql where clause beginner"
+                  },
+                  {
+                    "day": 19,
+                    "title": "AND and OR Operators",
+                    "objective": "Combine multiple conditions in SQL queries.",
+                    "minutes": 15,
+                    "search_query": "sql and or operators"
+                  },
+                  {
+                    "day": 20,
+                    "title": "ORDER BY",
+                    "objective": "Sort query results in ascending or descending order.",
+                    "minutes": 15,
+                    "search_query": "sql order by tutorial"
+                  },
+                  {
+                    "day": 21,
+                    "title": "Week 3 Review",
+                    "objective": "Practice writing basic SELECT and WHERE queries.",
+                    "minutes": 15,
+                    "search_query": "sql basic queries practice"
+                  }
+                ]
+              },
+              {
+                "theme": "SQL Aggregation and Practice",
+                "why": "Finalizing your skills with aggregation and a small project.",
+                "days": [
+                  {
+                    "day": 22,
+                    "title": "COUNT Function",
+                    "objective": "Count rows and non-null values in SQL.",
+                    "minutes": 15,
+                    "search_query": "sql count function"
+                  },
+                  {
+                    "day": 23,
+                    "title": "SUM and AVG",
+                    "objective": "Calculate totals and averages in SQL.",
+                    "minutes": 15,
+                    "search_query": "sql sum and avg functions"
+                  },
+                  {
+                    "day": 24,
+                    "title": "GROUP BY",
+                    "objective": "Group data for aggregate analysis.",
+                    "minutes": 15,
+                    "search_query": "sql group by tutorial for beginners"
+                  },
+                  {
+                    "day": 25,
+                    "title": "HAVING Clause",
+                    "objective": "Filter grouped data using HAVING.",
+                    "minutes": 15,
+                    "search_query": "sql having clause beginner"
+                  },
+                  {
+                    "day": 26,
+                    "title": "Introduction to JOINs",
+                    "objective": "Combine two tables using an INNER JOIN.",
+                    "minutes": 15,
+                    "search_query": "sql inner join beginner tutorial"
+                  },
+                  {
+                    "day": 27,
+                    "title": "Small Project Prep",
+                    "objective": "Plan a simple data analysis query workflow.",
+                    "minutes": 15,
+                    "search_query": "sql portfolio project beginner"
+                  },
+                  {
+                    "day": 28,
+                    "title": "Final Review Project",
+                    "objective": "Run a complete query set answering a sample business question.",
+                    "minutes": 15,
+                    "search_query": "sql practice project walkthrough"
+                  }
+                ]
+              }
+            ]
+          },
+          "source": "model",
+          "generatedAt": "2026-12-23T22:38:51.132Z",
+          "profile": {
+            "name": "Tester",
+            "goal": "data analysis with spreadsheets and SQL",
+            "level": "Beginner",
+            "whyItMatters": "career",
+            "dailyMinutes": 15,
+            "bestTimeOfDay": "Evening",
+            "mainDistraction": "Phone",
+            "pastAttempts": "First try",
+            "pledgeAmount": "₦0 / week",
+            "pledgeAmountMinor": 0,
+            "currency": "NGN"
+          }
+        },
+        "confirmed": null,
+        "sessions": [],
+        "quizzes": [],
+        "ledger": []
+      }
+    },
+    "3228a9c3-e505-49c2-845b-eae40823c013": {
+      "id": "3228a9c3-e505-49c2-845b-eae40823c013",
+      "activeMode": "new",
+      "createdAt": "2026-12-26T21:12:31.738Z",
+      "updatedAt": "2026-12-26T21:12:40.497Z",
+      "learner": {
+        "profile": null,
+        "draft": null,
+        "confirmed": null,
+        "sessions": [],
+        "quizzes": [],
+        "ledger": []
+      }
+    },
+    "6b1f8c9b-5c67-4045-8f61-7300a9cdcd6c": {
+      "id": "6b1f8c9b-5c67-4045-8f61-7300a9cdcd6c",
+      "activeMode": "demo",
+      "createdAt": "2026-12-26T21:30:12.865Z",
+      "updatedAt": "2026-12-26T21:30:12.865Z",
+      "learner": {
+        "profile": null,
+        "draft": null,
+        "confirmed": null,
+        "sessions": [],
+        "quizzes": [],
+        "ledger": []
+      }
+    },
+    "909b5d52-af53-401e-8f23-dae20c71c49c": {
+      "id": "909b5d52-af53-401e-8f23-dae20c71c49c",
+      "activeMode": "demo",
+      "createdAt": "2026-12-27T02:54:46.926Z",
+      "updatedAt": "2026-12-27T02:54:46.928Z",
+      "learner": {
+        "profile": null,
+        "draft": null,
+        "confirmed": null,
+        "sessions": [],
+        "quizzes": [],
+        "ledger": []
+      }
+    }
+  }
+}

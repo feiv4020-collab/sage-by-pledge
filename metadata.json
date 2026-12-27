@@ -1,0 +1,6 @@
+{
+  "name": "Sage by Pledge",
+  "description": "An AI learning coach that builds calm, four-week pledge learning plans and tracks honest progress statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
